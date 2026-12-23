@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Vaibhav Katekar 👋
 
-<!--
-**KatekarVaibhav/Katekarvaibhav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | Aspiring Python Developer
 
-Here are some ideas to get you started:
+I'm currently learning Python and building practical projects to improve my programming and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+- Python
+- SQL
+- Flask
+- HTML & CSS
+- Git & GitHub
+- MySQL
+
+### 🚀 Projects
+- **LeafDoc** – Crop Leaf Disease Detection using Deep Learning.
+- **Python Practice** – Python fundamentals and programming exercises.
+
+### 📚 Currently Learning
+- Python Programming
+- SQL & Database Management
+- Backend Development
+- REST APIs
+- Git & GitHub
+
+### 🎯 My Goal
+To become a skilled Python Developer by building real-world projects and continuously improving my technical skills.
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/vaibhavkatekar16/
+- Email: vaibhavkatekar45@gmail.com
